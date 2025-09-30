@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">defensa_broadcast_job</string>
+    <string name="wifi_on">Estado de WiFi: Activado</string>
+    <string name="wifi_off">Estado de WiFi: Desactivado</string>
+    <string name="wifi_conectado">Estado de WiFi: Conectado</string>
+</resources>
